@@ -1,6 +1,6 @@
 # DNS Solver
 
-DNS Solver est un scanner de reconnaissance DNS avancé écrit en Python. Il permet d'explorer récursivement l'infrastructure DNS d'un domaine cible, de découvrir des sous-domaines, d'analyser les relations entre les enregistrements et de présenter les résultats sous forme de graphes et de rapports détaillés.
+DNS Solver est un scanner de reconnaissance DNS écrit en Python. Il permet d'explorer récursivement l'infrastructure DNS d'un domaine cible, de découvrir des sous-domaines, d'analyser les relations entre les enregistrements et de présenter les résultats sous forme de graphes et de rapports détaillés.
 
 ## Description
 
